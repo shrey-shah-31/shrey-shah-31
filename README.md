@@ -1,6 +1,6 @@
 # 💫 Hi 👋, I'm Shrey Shah
 
-**A passionate Business/Data Analyst || Data Engineer || Student from India**
+**A passionate Business/Data Analyst || QA Engineer || Student from India**
 
 •🔭 **I’m currently pursuing**: B.Tech degree in Computer Engineering at Sardar Vallabhbhai Patel Institute of Technology, Vasad.
 
